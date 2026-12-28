@@ -1,15 +1,51 @@
 name: MysteryPlugin
 version: ${project.version}
 main: dev.notdonut.mysteryplugin.MysteryPlugin
-description: A plugin built from visual requirements.
+description: An original all-in-one survival multiplayer gameplay plugin.
 author: NotDonut
 api-version: '1.21'
 commands:
-  quickbuy:
-    description: Opens the Quick Buy menu.
-    aliases: [qb]
-    permission: mysteryplugin.quickbuy
+  donut:
+    description: Opens the main SMP menu.
+    aliases: [menu]
+  bal:
+    description: View your balance or another online player's balance.
+    aliases: [balance]
+  pay:
+    description: Pay another online player.
+  sethome:
+    description: Set a home.
+  home:
+    description: Teleport to a home.
+  delhome:
+    description: Delete a home.
+  homes:
+    description: List your homes.
+  spawn:
+    description: Teleport to server spawn.
+  setspawn:
+    description: Set server spawn.
+    permission: mystery.admin
+  rtp:
+    description: Randomly teleport in a world.
+  sell:
+    description: Sell eligible items in your inventory.
+  shop:
+    description: Open the server shop.
+  ah:
+    description: Open the auction house or list the item in your hand.
+  tpa:
+    description: Request to teleport to another player.
+  tpaccept:
+    description: Accept a teleport request.
+  tpdeny:
+    description: Deny a teleport request.
 permissions:
-  mysteryplugin.quickbuy:
-    description: Allows opening the Quick Buy menu.
-    default: true
+  mystery.admin:
+    default: op
+  mystery.homes.9:
+    default: false
+  mystery.homes.27:
+    default: false
+  mystery.homes.90:
+    default: false

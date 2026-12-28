@@ -1,0 +1,37 @@
+messages:
+  prefix: "§bSMP §8» §r"
+economy:
+  currency-symbol: "$"
+  starting-balance: 0.0
+homes:
+  default-limit: 3
+rtp:
+  default-world: world
+  radius: 5000
+  require-survival: true
+auction:
+  max-price: 1000000000.0
+shop:
+  items:
+    ENDER_PEARL: 250.0
+    GOLDEN_APPLE: 1500.0
+    TOTEM_OF_UNDYING: 25000.0
+    OBSIDIAN: 125.0
+    END_CRYSTAL: 500.0
+    EXPERIENCE_BOTTLE: 100.0
+    ELYTRA: 100000.0
+    SHULKER_BOX: 12000.0
+sell-prices:
+  COBBLESTONE: 0.05
+  STONE: 0.10
+  OAK_LOG: 1.25
+  SPRUCE_LOG: 1.25
+  BIRCH_LOG: 1.25
+  IRON_INGOT: 8.0
+  GOLD_INGOT: 12.0
+  DIAMOND: 150.0
+  EMERALD: 100.0
+  NETHERITE_SCRAP: 500.0
+  WHEAT: 0.5
+  CARROT: 0.5
+  POTATO: 0.5

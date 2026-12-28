@@ -1,40 +1,51 @@
 # MysteryPlugin
 
-**Current implementation: Quick Buy GUI prototype (v1.0.0)**
+An original all-in-one survival multiplayer plugin for Paper. It is designed from general SMP gameplay conventions, not from screenshots, copied source, or external plugin references.
 
-A Paper Minecraft plugin developed from the reference images supplied during this challenge. Each image is interpreted as a feature request, implemented, documented here, and released with an incremented version.
+## Included features
 
-## Quick Buy
+- **Economy:** persistent balances, `/bal`, `/pay`, currency formatting.
+- **Homes:** `/sethome [name]`, `/home [name]`, `/delhome [name]`, `/homes`; default limit 3 with permission tiers for 9, 27, and 90.
+- **Travel:** `/spawn`, operator-only `/setspawn`, `/rtp [world]` with safe-location checks and world-border bounds.
+- **Teleport requests:** `/tpa <player>`, `/tpaccept`, `/tpdeny`; requests expire after 60 seconds.
+- **Shop:** `/shop` configurable item GUI.
+- **Selling:** `/sell` sells configured plain item stacks from storage slots.
+- **Auction house:** `/ah` browses persistent listings; `/ah sell <price>` lists the item in your main hand.
+- **Main menu:** `/donut` or `/menu` opens the SMP hub GUI.
 
-The first reference image showed a chest-style inventory titled **Quick Buy**. This version recreates the visible layout:
+## Configuration and storage
 
-- `/quickbuy` (alias `/qb`) opens a 54-slot menu titled **Quick Buy**.
-- The first row begins with Oak Leaves (64), Ender Pearls (16), and a Totem of Undying.
-- The bottom toolbar shows Hopper, Ender Chest, Anvil, Oak Sign, Chest, and Blaze Rod icons.
-- Menu items cannot be moved or taken.
-- Shift-clicking player inventory items cannot insert them into the menu.
-- The player's inventory remains accessible while the menu is open.
+- `config.yml`: prices, sell values, RTP, home limits, currency display.
+- `balances.yml`: player balances.
+- `auctions.yml`: auction listings.
+- Homes and spawn are saved in the plugin config.
 
-## Not implemented yet
+## Permissions
 
-The reference image does not reveal the behavior of the item buttons or toolbar icons. They are visual placeholders for now: this prototype does not charge currency, buy items, edit quick slots, or navigate categories. Those behaviors will be added when the visual requirements make them clear rather than guessed.
+| Permission | Default | Purpose |
+|---|---|---|
+| `mystery.admin` | op | Set server spawn |
+| `mystery.homes.9` | false | 9 homes |
+| `mystery.homes.27` | false | 27 homes |
+| `mystery.homes.90` | false | 90 homes |
 
 ## Compatibility
 
 - Target: Paper 26.4.1
 - Java: 25
-- Compatibility with other server versions is unverified.
+- Other server versions are unverified.
+- No Vault, PlaceholderAPI, or LuckPerms dependency is required.
 
-## Build locally
+## Build
 
 ```bash
-mvn clean package
+mvn --batch-mode clean package
 ```
 
 The JAR is generated in `target/`.
 
-## Automatic releases
+## Releases
 
-Every push to `main` starts GitHub Actions. The workflow calculates the next patch version from the latest release tag, builds with Java 25, and publishes the resulting JAR as a GitHub Release. Release tags use `vMAJOR.MINOR.PATCH`.
+A push to `main` triggers GitHub Actions. It increments the patch version based on the latest release tag, builds with Java 25, and attaches the JAR to a GitHub Release.
 
-All plugin code and documentation are created using ChatGPT.
+All plugin code and documentation are created with ChatGPT.
