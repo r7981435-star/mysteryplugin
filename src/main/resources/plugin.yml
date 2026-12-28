@@ -3,7 +3,7 @@ version: ${project.version}
 main: dev.notdonut.mysteryplugin.MysteryPlugin
 description: An original all-in-one survival multiplayer gameplay plugin.
 author: NotDonut
-api-version: '1.21'
+api-version: '26.4'
 commands:
   donut:
     description: Opens the main SMP menu.
