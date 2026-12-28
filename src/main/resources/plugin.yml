@@ -1,0 +1,5 @@
+name: MysteryPlugin
+version: ${project.version}
+main: dev.notdonut.mysteryplugin.MysteryPlugin
+description: A plugin built from visual requirements.
+author: NotDonut
