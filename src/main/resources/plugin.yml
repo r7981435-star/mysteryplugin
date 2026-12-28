@@ -3,3 +3,13 @@ version: ${project.version}
 main: dev.notdonut.mysteryplugin.MysteryPlugin
 description: A plugin built from visual requirements.
 author: NotDonut
+api-version: '1.21'
+commands:
+  quickbuy:
+    description: Opens the Quick Buy menu.
+    aliases: [qb]
+    permission: mysteryplugin.quickbuy
+permissions:
+  mysteryplugin.quickbuy:
+    description: Allows opening the Quick Buy menu.
+    default: true
